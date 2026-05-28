@@ -1,6 +1,6 @@
 # Кластеризация сигналов сцинтилляционного детектора
 
-**Курсовая работа · Классическое машинное обучение · НИЯУ МИФИ (Skillfactory) · 2026**
+**Сессионное задание · Классическое машинное обучение · НИЯУ МИФИ (Skillfactory) · 2026**
 
 ![Python 3.10](https://img.shields.io/badge/Python-3.10-blue)
 ![scikit-learn 1.3](https://img.shields.io/badge/scikit--learn-1.3-orange)
