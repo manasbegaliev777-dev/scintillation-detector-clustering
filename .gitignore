@@ -1,12 +1,19 @@
-# Датасет (большой файл, не включается в репозиторий)
-*.txt
+# === Датасет (большой файл соревнования, не включается в репозиторий) ===
+Run200_Wave_0_1.txt
 data/*.txt
 data/*.csv
+notebooks/*.txt
 
-# Submission-файлы
+# Явно НЕ игнорировать документацию проекта
+!requirements.txt
+!README.md
+!data/README.md
+!report/README.md
+
+# === Submission-файлы ===
 submission*.csv
 
-# Python
+# === Python ===
 __pycache__/
 *.py[cod]
 *.pyo
@@ -14,24 +21,26 @@ __pycache__/
 *.egg-info/
 dist/
 build/
+*.so
 
-# Jupyter
+# === Jupyter ===
 .ipynb_checkpoints/
-*.ipynb_checkpoints
+*-checkpoint.ipynb
 
-# Виртуальные окружения
+# === Виртуальные окружения ===
 venv/
 env/
+.env
 .env/
 .venv/
 
-# IDE
+# === IDE / редакторы ===
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# === OS ===
 .DS_Store
 Thumbs.db
 desktop.ini
